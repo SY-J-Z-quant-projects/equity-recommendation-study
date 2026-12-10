@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+results/
+data/private/
+output/

@@ -1,0 +1,12 @@
+influencer_id,rec_date,signal,ticker
+1,2024-01-11,buy,AAA
+1,2024-01-11,sell,BBB
+2,2024-01-13,buy,CCC
+2,2024-01-13,sell,AAA
+3,2024-01-15,buy,BBB
+4,2024-01-16,sell,CCC
+1,2024-01-18,buy,BBB
+1,2024-01-18,sell,CCC
+2,2024-01-19,buy,AAA
+5,2024-01-20,buy,DDD
+5,2024-01-20,sell,BBB
